@@ -25,3 +25,4 @@
 - One supplier supplies many products
 - One order has many order items
 - One product appears in many order items
+- ![ER diagram](er_diagram.png)
